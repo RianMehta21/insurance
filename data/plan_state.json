@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-02T01:59:34",
+ "generated_at": "2026-11-23T03:24:14",
  "variants": {
   "F00012-01-000-03": {
    "age40": 7671,
@@ -492,46 +492,46 @@
    "prem_date": "20260101"
   },
   "F00021-01-000-03": {
-   "age40": 7010.71,
+   "age40": 7852.38,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 with SMM (HKD)",
    "plan": "''BetterCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00021-02-000-03": {
-   "age40": 11829.76,
+   "age40": 13248.81,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 with SMM (HKD)",
    "plan": "''BetterCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00021-03-000-03": {
-   "age40": 21671.43,
+   "age40": 24271.43,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 3 with SMM (HKD)",
    "plan": "''BetterCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00021-04-000-03": {
-   "age40": 904.76,
+   "age40": 1013.1,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 with SMM (USD)",
    "plan": "''BetterCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00021-05-000-03": {
-   "age40": 1526.19,
+   "age40": 1709.52,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 with SMM (USD)",
    "plan": "''BetterCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00021-06-000-03": {
-   "age40": 2796.43,
+   "age40": 3132.14,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 3 with SMM (USD)",
    "plan": "''BetterCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00022-01-000-03": {
    "age40": 6810.4,
@@ -1248,60 +1248,60 @@
    "prem_date": "20191016"
   },
   "F00037-01-000-03": {
-   "age40": 6770.24,
+   "age40": 6838.1,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 with SMM (HKD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00037-02-000-03": {
-   "age40": 8088.1,
+   "age40": 8169.05,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 with SMM (HKD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00037-03-000-03": {
-   "age40": 11622.62,
+   "age40": 11739.29,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 3 with SMM (HKD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00037-04-000-03": {
-   "age40": 21502.38,
+   "age40": 21717.86,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 4 with SMM (HKD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00037-05-000-03": {
-   "age40": 873.81,
+   "age40": 882.14,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 with SMM (USD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00037-06-000-03": {
-   "age40": 1044.05,
+   "age40": 1053.57,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 with SMM (USD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00037-07-000-03": {
-   "age40": 1500,
+   "age40": 1514.29,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 3 with SMM (USD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00037-08-000-03": {
-   "age40": 2775,
+   "age40": 2802.38,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 4 with SMM (USD)",
    "plan": "''TopCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00038-01-000-02": {
    "age40": 9263,
@@ -2543,32 +2543,32 @@
    "prem_date": "20260401"
   },
   "F00064-01-000-02": {
-   "age40": 8411.9,
+   "age40": 9084.52,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 (HKD)",
    "plan": "''FlexiCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00064-02-000-02": {
-   "age40": 12615.48,
+   "age40": 13625,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 (HKD)",
    "plan": "''FlexiCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00064-03-000-02": {
-   "age40": 1085.71,
+   "age40": 1172.62,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 (USD)",
    "plan": "''FlexiCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00064-04-000-02": {
-   "age40": 1627.38,
+   "age40": 1758.33,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 (USD)",
    "plan": "''FlexiCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "F00065-01-000-02": {
    "age40": 19212,
@@ -3519,98 +3519,98 @@
    "age40": 6198.81,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 - Asia (HKD 36,000 Deductible + HKD 36,000 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-02-000-01": {
    "age40": 7109.52,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 - Asia (HKD 18,000 Deductible + HKD 18,000 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-03-000-01": {
    "age40": 18032.14,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 3 - Asia (HKD 0 Deductible + HKD 0 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-04-000-01": {
    "age40": 12583.33,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 4 - Worldwide excluding USA (HKD 18,000 Deductible + HKD 18,000 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-05-000-01": {
    "age40": 31457.14,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 5 - Worldwide excluding USA (HKD 0 Deductible + HKD 0 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-06-000-01": {
    "age40": 40111.9,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 6 - Worldwide (HKD 18,000 Deductible + HKD 18,000 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-07-000-01": {
    "age40": 63175,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 7 - Worldwide (HKD 0 Deductible + HKD 0 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-08-000-01": {
    "age40": 800,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 1 - Asia (USD 4,640 Deductible + USD 4,640 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-09-000-01": {
    "age40": 917.86,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 2 - Asia (USD 2,320 Deductible + USD 2,320 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-10-000-01": {
    "age40": 2326.19,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 3 - Asia (USD 0 Deductible + USD 0 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-11-000-01": {
    "age40": 1623.81,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 4 - Worldwide excluding USA (USD 2,320 Deductible + USD 2,320 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-12-000-01": {
    "age40": 4059.52,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 5 - Worldwide excluding USA (USD 0 Deductible + USD 0 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-13-000-01": {
    "age40": 5176.19,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 6 - Worldwide (USD 2,320 Deductible + USD 2,320 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00077-14-000-01": {
    "age40": 8151.19,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Benefit Level 7 - Worldwide (USD 0 Deductible + USD 0 Benefit Contribution Amount)",
-   "plan": "''ChampCare'' Medical Insurance Plan",
+   "plan": "\"ChampCare\" Medical Insurance Plan",
    "prem_date": "20250110"
   },
   "F00078-01-000-01": {
@@ -3936,11 +3936,11 @@
    "prem_date": "20190401"
   },
   "S00028-01-000-03": {
-   "age40": 3140,
+   "age40": 3203,
    "insurer": "Chow Tai Fook Life Insurance Co Ltd",
    "level": "Standard Plan",
    "plan": "''WiseCare'' Medical Insurance Plan",
-   "prem_date": "20251123"
+   "prem_date": "20261123"
   },
   "S00029-01-000-02": {
    "age40": 4914,
